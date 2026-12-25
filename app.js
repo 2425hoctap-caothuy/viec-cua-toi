@@ -87,7 +87,7 @@ function themDinhKy() {
 function mucCua(v) {
   if (MUC[v.muc]) return v.muc;
   const han = tuIso(v.han), con = han ? cach(han, homNay()) : null;
-  const theoHan = con === null || con > 7 ? 'xanh' : con <= 1 ? 'do' : 'vang';
+  const theoHan = con === null || con > 5 ? 'xanh' : con <= 1 ? 'do' : 'vang';
   const bac = ['xanh', 'vang', 'do'];
   return bac.indexOf(v.toi_thieu) > bac.indexOf(theoHan) ? v.toi_thieu : theoHan;
 }
@@ -253,7 +253,7 @@ async function keuChuong() {
   tingTing();
 }
 function reo() {
-  if (!cd.chuong || !duLieu.viec.some(v => !v.xong && mucCua(v) === 'do')) return;
+  if (!cd.chuong || !duLieu.viec.some(v => !v.xong && mucCua(v) !== 'xanh')) return;
   keuChuong();
   document.body.classList.remove('nhay'); void document.body.offsetWidth; document.body.classList.add('nhay');
   if (navigator.vibrate) navigator.vibrate([200, 100, 200]);
@@ -461,7 +461,7 @@ function hopChuong() {
     cd.gio = [...ds].sort(); luuCd(); dong();
   };
   mo('Giờ chuông và nhạc chuông', truong('Giờ reo (ví dụ 6g30, 11g, 19g30)', gio),
-    e('p', { class: 'ghi' }, 'Chuông chỉ reo khi còn việc khẩn cấp và ứng dụng đang mở. Muốn chắc chắn được nhắc khi đã tắt ứng dụng, bấm vào việc rồi chọn "Đưa vào lịch".'),
+    e('p', { class: 'ghi' }, 'Chuông chỉ reo khi có việc còn 5 ngày trở xuống và ứng dụng đang mở. Muốn chắc chắn được nhắc khi đã tắt ứng dụng, bấm vào việc rồi chọn "Đưa vào lịch".'),
     truong('Chọn bài làm chuông', tep), ten, loi,
     e('div', { class: 'nut-hang' }, nut('Nghe thử', keuChuong), nut('Dừng', dungNhac),
       nut('Dùng chuông cũ', () => { dungNhac(); cd.tenNhac = null; luuCd(); ten.textContent = 'Đang dùng: chuông ting ting'; }),
