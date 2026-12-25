@@ -13,15 +13,25 @@
 </head>
 <body>
 <main id="to">
-  <header>
+  <header id="dau">
     <img id="hinhDau" alt="">
-    <div class="hang"><h1>VIỆC CỦA TÔI</h1><button id="taiLai">↻ Tải lại</button></div>
-    <p id="phuDe">Đang tải...</p>
+    <div class="hang">
+      <h1>VIỆC CỦA TÔI</h1>
+      <button id="nutNoi" hidden>Ghim nổi</button>
+      <button id="nutNen">🎨 Nền</button>
+      <button id="nutCaiDat" aria-label="Cài đặt">⚙</button>
+      <button id="nutGon" aria-label="Thu gọn">—</button>
+    </div>
+    <p id="phuDe"></p>
+    <p id="trangThai"></p>
   </header>
   <div id="ds"></div>
   <footer><img id="hinhChan" alt=""></footer>
 </main>
+<div id="hoa" aria-hidden="true"></div>
+<dialog id="hop"></dialog>
 <script src="nen.js"></script>
-<script src="xem.js"></script>
+<script src="app.js"></script>
+<script src="dongbo.js"></script>
 </body>
 </html>

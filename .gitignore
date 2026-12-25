@@ -2,7 +2,8 @@
 !.gitignore
 !index.html
 !kieu.css
-!xem.js
+!app.js
+!dongbo.js
 !nen.js
 !sw.js
 !icon-192.png

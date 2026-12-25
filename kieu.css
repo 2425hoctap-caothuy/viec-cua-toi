@@ -54,4 +54,5 @@ button.xoa{color:#c62828;border-color:#c62828}
 .nhay header{animation:nhay .7s 5}
 @keyframes nhay{50%{background:#ff8a80}}
 .viec .o{display:inline-block;text-align:center}
-.viec .giua{display:block}
+#trangThai{margin:0;padding:0 8px 6px;font-size:15px;font-style:italic;color:#6b6b6b}
+#trangThai.loi{color:#c62828}
