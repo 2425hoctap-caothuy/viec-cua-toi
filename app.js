@@ -169,7 +169,7 @@ function ve() {
   const nay = homNay(), chua = duLieu.viec.filter(v => !v.xong), xong = duLieu.viec.filter(v => v.xong);
   const nhom = { do: [], vang: [], xanh: [] };
   chua.forEach(v => nhom[mucCua(v)].push(v));
-  $('phuDe').textContent = THU[thuCua(nay)] + ', ' + ngayThang(nay) + '/' + nay.getFullYear() + '  •  ' + nhom.do.length + ' khẩn cấp, ' + chua.length + ' việc chưa xong';
+  $('phuDe').textContent = THU[thuCua(nay)] + ', ' + ngayThang(nay) + '/' + nay.getFullYear() + '  •  ' + nhom.do.length + ' khẩn cấp, ' + chua.length + ' việc chưa xong  •  Phiên bản 1';
   $('nutGon').textContent = cd.thuGon ? '▼' : '—';
   const ds = $('ds'); ds.textContent = '';
   if (cd.thuGon) {
